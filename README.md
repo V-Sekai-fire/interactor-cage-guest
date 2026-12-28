@@ -1,4 +1,4 @@
-# interactor-cage
+# interactor-cage-guest
 
 The cage stage as a godot-sandbox guest: the (1,3) biharmonic bind and the in-motion cage fit on L-BFGS-B.
 
@@ -14,6 +14,10 @@ lake build
 ```
 
 `kernels/cage/gen.sh` regenerates the kernels from Lean.
+
+## Status
+
+The `lean` workflow builds the Lean kernels. No workflow here builds the guest ELF; `transport-meshing-pen` does.
 
 ## Licence
 
