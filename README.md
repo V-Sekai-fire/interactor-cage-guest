@@ -8,6 +8,15 @@ The Lean tree states the cage kernels and emits them as Slang, which compiles fo
 
 ## Build and run
 
+The guest ELF builds from this repository and its `vendor/` folder, with the toolchain file of `repository-riscv64-sysroot`:
+
+```sh
+cmake -S . -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE=<repository-riscv64-sysroot>/toolchain.cmake
+cmake --build build --target cage
+```
+
+The Lean kernels:
+
 ```sh
 cd lean
 lake build
@@ -17,7 +26,7 @@ lake build
 
 ## Status
 
-The `lean` workflow builds the Lean kernels. No workflow here builds the guest ELF; `transport-meshing-pen` does.
+The `lean` workflow builds the Lean kernels. No workflow builds the guest ELF; `CMakeLists.txt` defines it.
 
 ## Licence
 
